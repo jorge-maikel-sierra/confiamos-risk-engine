@@ -1,9 +1,9 @@
 {
-  "current_day": 52,
+  "current_day": 53,
   "total_days": 100,
   "project_name": "Confiamos Risk Engine (CRE)",
   "client": "Cooperativa Confiamos",
-  "last_sent_at": "2026-12-13T05:00:05.153011+00:00",
+  "last_sent_at": "2026-12-14T04:06:38.062468+00:00",
   "history": [
     {
       "day_number": 1,
@@ -263,6 +263,11 @@
     {
       "day_number": 51,
       "sent_at": "2026-12-13T05:00:05.153011+00:00",
+      "status": "delivered"
+    },
+    {
+      "day_number": 52,
+      "sent_at": "2026-12-14T04:06:38.062468+00:00",
       "status": "delivered"
     }
   ]

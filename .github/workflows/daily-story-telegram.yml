@@ -1,9 +1,7 @@
 name: Daily Telegram Story Dispatcher
 
 on:
-  schedule:
-    # 8:00 AM America/Bogota (UTC-5) -> 13:00 UTC todos los días
-    - cron: '0 13 * * *'
+  # Programación diaria desactivada por solicitud del usuario; solo ejecución manual.
   workflow_dispatch:
     inputs:
       day:
